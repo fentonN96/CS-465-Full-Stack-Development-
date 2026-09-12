@@ -6,7 +6,7 @@ const travlrController = require('../controllers/travlr'); // loads controller f
 // heart of MVC
 // actual route to response, URL path (/travlr), and function to run it. 
 // visual: user visits /travlr, it will run the displayTripsPage controller.
-router.get('/travlr', travlrController.displayTripsPage);
+router.get('/', travlrController.displayTripsPage);
 
 // activate route by making it available
 // it will send the router back to the main page app so it can be used. 
