@@ -1,28 +1,22 @@
 // Controller for Trips page
-// Notes: 'req' means request coming from the browser
-//        'res' means response we send back 
-const displayTripsPage = (req, res) => {  //Express runs when user visits the page
-    // tells Express that the Handlebars file (travlr.hbs will be loaded)
-    // and gives it and a variable called title. 
+// Notes: 'req' = incoming browser request
+//        'res' = server response we send back
+
+// Here lets us read files by loading Node's file system module.
+var fs = require('fs');
+
+// Read trips.json from the data folder. 'fs.readFileSync('./data/trips.json')'.
+// Then JSON text is converted into JavaScript array. 'JSON.parse(...)'
+var trips = JSON.parse(fs.readFileSync('./data/trips.json', 'utf8'));
+
+//Controller function (Express will run this whenever a user visits the travel page).
+const displayTripsPage = (req, res) => {
+    //Loads the Handlebars page and then hands it the data (title and trip data).
     res.render('travlr', {
+        // variables inside the template. 
         title: 'Available Trips',
-        trips: [
-            {
-                name: 'Gale Reef',
-                image: 'reef1.jpg',
-                description: 'Sed et augue lorem. In sit amet placerat arcu. Mauris volutpat ipsum ac justo mollis vel vestibulum orci gravida. Vestibulum sit amet porttitor odio. Nulla facilisi. Fusce at pretium felis.Sed consequat libero ut turpis venenatis ut aliquam risus semper. Etiam convallis mi vel risus pretium sodales. Etiam nunc lorem ullamcorper vitae laoreet.'
-            },
-            {
-                name: "Dawson's Reef",
-                image: 'reef2.jpg',
-                description: 'Integer magna leo, posuere et dignissim vitae, porttitor at odio. Pellentesque a metus nec magna placerat volutpat. Nunc nisi mi, elementum sit amet aliquet quis, tristique quis nisl. Curabitur odio lacus, blandit ut hendreritvulputate, vulputate at est. Morbi aliquet viverra metus eu consectetur. In lorem dui, elementum sit amet convallis ac, tincidunt vel sapien.'
-            },
-            {
-                name: "Claire's Reef",
-                image: 'reef3.jpg',
-                description: 'Donec sed felis risus. Nulla facilisi. Donec a orci tellus, et auctor odio. Fusce ac orci nibh, quis semper arcu. Cras orci neque, euismod et accumsan ac, sagittis molestie lorem. Proin odio sapien, elementum at tempor non.Vulputate eget libero. In hac habitasse platea dictumst. Integer purus justo, egestas eu consectetur eu, cursus in tortor. Quisque nec nunc ac mi ultrices iaculis.'
-            }
-        ]
+        trips: trips  // coming straight from trips.json. (meaning its now with JSON data, controller is dynamic and not static).
+
     });
 };
 

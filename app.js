@@ -1,3 +1,6 @@
+// Activate the MongoDB connection
+require('./app_server/models/db');
+
 // These core dependencies import Node.js and Express modules your app needs. 
 var createError = require('http-errors');    // genearate error objects like 404 not found.
 var express = require('express');            // main web framework.
