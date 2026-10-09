@@ -1,5 +1,5 @@
-// Activate the MongoDB connection
-require('./app_server/models/db');
+// Use to connect website to MongoDB, but now we need API connect to MongDB. 
+require('./app_api/models/db'); // Instead of app_server, input app_api.
 
 // These core dependencies import Node.js and Express modules your app needs. 
 var createError = require('http-errors');    // genearate error objects like 404 not found.
@@ -14,7 +14,9 @@ var hbs = require('hbs');                    // loads the Handlebars mdodule (re
 // Matters because route tell Express 'user is visiting URL, run this controller.'
 var indexRouter = require('./app_server/routes/index');
 var usersRouter = require('./app_server/routes/users');
-var travlrRouter = require('./app_server/routes/travlr');
+
+// Added the apiRouter so that the API routes can be loaded. 
+const apiRouter = require('./app_api/routes/index');
 
 // Creates the Express app object.
 // All (routes, middlware, views) will attach to this object.
@@ -43,7 +45,9 @@ app.use(express.static(path.join(__dirname, 'public'))); // Serves static files 
 // Lets the URL paths be able to connect to route files.
 app.use('/', indexRouter);  // homepage
 app.use('/users', usersRouter); // users page
-app.use('/travlr', travlrRouter); // trips page
+// Mounts the API router; tells Express that any route starting with /api should use the API router. 
+// NOTE: now the API endpoints are live: /api/trips and /api/trips/:tripCode .
+app.use('/api', apiRouter); 
 
 //if none of the routes matches the requests, 404 error is created. Prevents crashes with bad URLs.
 app.use(function(req, res, next) {

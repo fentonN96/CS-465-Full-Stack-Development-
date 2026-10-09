@@ -21,7 +21,7 @@ const tripSchema = new mongoose.Schema({
 
 // Here the schema will be converted into a Model. 
 // the model is what the controllers will use to: find trips, create trips, etc. 
-const Trip = mongoose.model('trips', tripSchema);
+const Trip = mongoose.model('Trip', tripSchema);
 // Next, export the model (so other files can use it).
 // Reason being is that this will let the controllers and seed script to access the Trip model. 
 module.exports = Trip; 
