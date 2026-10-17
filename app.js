@@ -41,6 +41,15 @@ app.use(express.urlencoded({ extended: false })); // Express can read form submi
 app.use(cookieParser()); // reads cookies they are sent by the browser.
 app.use(express.static(path.join(__dirname, 'public'))); // Serves static files (CSS, images).
 
+//Enable CORS
+app.use('/api', (req, res, next) => {
+  res.header('Access-Control-Allow-Origin', 'http://localhost:4200');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept');
+  res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');
+  next();
+
+});
+
 // Register routes which are the heart of MVC routing.
 // Lets the URL paths be able to connect to route files.
 app.use('/', indexRouter);  // homepage

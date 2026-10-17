@@ -10,8 +10,14 @@ const tripsController = require('../controllers/trips');
 
 // Defines route for GET: /api/trips for returning ALL trips (JSON data).
 router.get('/trips', tripsController.tripsList);
+// defines route for POST: /api/trips for adding a new Trip. 
+router.post('/trips', tripsController.tripsAddTrip);
 // Defines route for GET: /api/trips/:tripCode for returning ONE trip (JSON data).
 router.get('/trips/:tripCode', tripsController.tripsFindByCode);
+
+// Defines route for PUT: /api/trips/:tripCode to update one Trip.
+router.put('/trips/:tripCode', tripsController.tripsUpdateTrip);
+
 
 router.get('/ping', (req, res) => {
   res.json({ message: 'api is alive' });
