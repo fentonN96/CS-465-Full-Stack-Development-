@@ -1,4 +1,5 @@
 // Use to connect website to MongoDB, but now we need API connect to MongDB. 
+require('dotenv').config(); // allows Express to read JWT_SECRET from the .env file
 require('./app_api/models/db'); // Instead of app_server, input app_api.
 
 // These core dependencies import Node.js and Express modules your app needs. 
@@ -8,6 +9,10 @@ var path = require('path');                  // creates safe file paths (views, 
 var cookieParser = require('cookie-parser'); // lets Express be able to read cookies sent by the browser.
 var logger = require('morgan');              // logs HTTP requests (helps with debugging).
 var hbs = require('hbs');                    // loads the Handlebars mdodule (register partials).
+
+// Wire in our authentication module
+var passport = require('passport');
+require('./app_api/config/passport');
 
 // Here this will load route files from app_server instead of default routes folder.
 // this let's Express know its there by the imports of route modules.
@@ -40,11 +45,12 @@ app.use(express.json()); // allows Epxress to be able to read JSON bodies (APIs)
 app.use(express.urlencoded({ extended: false })); // Express can read form submissions.
 app.use(cookieParser()); // reads cookies they are sent by the browser.
 app.use(express.static(path.join(__dirname, 'public'))); // Serves static files (CSS, images).
+app.use(passport.initialize());  //activiates it in Express.
 
 //Enable CORS
 app.use('/api', (req, res, next) => {
   res.header('Access-Control-Allow-Origin', 'http://localhost:4200');
-  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept');
+  res.header('Access-Control-Allow-Headers', 'Origin, X-Requested-With, Content-Type, Accept, Authorization');
   res.header('Access-Control-Allow-Methods', 'GET, POST, PUT, DELETE');
   next();
 
@@ -57,6 +63,15 @@ app.use('/users', usersRouter); // users page
 // Mounts the API router; tells Express that any route starting with /api should use the API router. 
 // NOTE: now the API endpoints are live: /api/trips and /api/trips/:tripCode .
 app.use('/api', apiRouter); 
+
+// Catch unauthorized error and create 401
+app.use((err, req, res, next) => {
+  if (err.name === 'UnauthorizedError') {
+    res
+      .status(401)
+      .json({ "message": err.name + ": " + err.message });
+  }
+});
 
 //if none of the routes matches the requests, 404 error is created. Prevents crashes with bad URLs.
 app.use(function(req, res, next) {
