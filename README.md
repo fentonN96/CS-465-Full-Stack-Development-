@@ -33,6 +33,32 @@ ________________________________________________________________________________
 
 <img width="975" height="490" alt="image" src="https://github.com/user-attachments/assets/dfdab5d2-8de2-498d-b635-3e7180ab028e" />
 When logged out, there is no edit, or add in option. And if you noticed in the right upper hand corner there is ‘Sign In”.
+______________________________________________________________________________________________________________________________________________________
 
+<img width="975" height="489" alt="image" src="https://github.com/user-attachments/assets/a205e3ee-a5ed-412a-b1ef-00c7da2fc2c2" />
+Login Process. 
+______________________________________________________________________________________________________________________________________________________
 
+<img width="975" height="440" alt="image" src="https://github.com/user-attachments/assets/0fa59443-4ffd-48c2-862e-beaf46509984" />
+As you can see we are logged in; Edit and Add Trip is available. Log Out is now in the right upper hand corner. 
+______________________________________________________________________________________________________________________________________________________
 
+<img width="1077" height="549" alt="image" src="https://github.com/user-attachments/assets/670e439c-cd1a-4259-b9d3-7b4a0c8d9e58" />
+<img width="1068" height="547" alt="image" src="https://github.com/user-attachments/assets/089c2010-1159-410c-b146-1e7870e233e4" />
+<img width="1077" height="549" alt="image" src="https://github.com/user-attachments/assets/3ea2c934-0836-474c-bcf9-6472e8a5bbcf" />
+Edit information: Gale Reef Updated 2 instead of Gale Reef Updated
+______________________________________________________________________________________________________________________________________________________
+
+<img width="1072" height="544" alt="image" src="https://github.com/user-attachments/assets/80906a36-58d5-4eb5-b8f7-ff8c5f23a7b1" />
+<img width="1066" height="512" alt="image" src="https://github.com/user-attachments/assets/f4becf03-84c2-4d5b-ab16-43767261a723" />
+Adding Trip with Sandy Reef
+______________________________________________________________________________________________________________________________________________________
+
+<img width="1077" height="571" alt="image" src="https://github.com/user-attachments/assets/be5581bd-a29e-43ff-8679-9c57cb1bcfbb" />
+if I wanted to delete Sandy Reef, I would need to do it manually in MongoDB Compass (there is not DELETE API request). Again, manual database cleanup and is separate from implementing a REST DELETE endpoint.  
+<img width="1056" height="532" alt="image" src="https://github.com/user-attachments/assets/e1427246-fa6c-431d-b19f-084ba3843765" />
+
+______________________________________________________________________________________________________________________________________________________
+
+<img width="1103" height="565" alt="image" src="https://github.com/user-attachments/assets/5c1b8b5f-4f1e-4f17-a4e2-0e2634f3cd6e" />
+Here the public Express side runs
