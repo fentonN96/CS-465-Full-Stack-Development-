@@ -23,3 +23,8 @@ Reflection
 One of the most important takeaways from this course has taught me the meaning of how different layers of the full-stack application are able to communicate; especially why it is separated for better maintainability. I was able to learn how to add a trip, store that information in MongoDB, retrieve it through API, and then display it through Angular that can be edited and eventually protect the administrative features with authentication. 
 There were parts of the project that made me frustrated, especially when I had several similarly named files open, or when adding one new layer caused something that previously worked to stop working. At the same time, I took it slow and worked through those problems, which made me retain what I had learned the most. I had become better at different skills such as slowing down, breaking it into parts, and figuring out what caused the problem in the application by doing it one step at a time. I have also kept notes when reading along the full-stack guide instructions to keep tabs on where I am at, and if I had any questions on the functions or why it's the way it is. 
 This course has strengthened my interest in software engineering, full-stack development, backend development, and areas related to cloud and DevOps. I am also interested in continuing to explore AI and game development. Even when finishing the course, I do not suddenly know every technology or solution. However, I feel like I now have a better foundation set up when approaching technology I have not used before, understanding how the pieces connect, troubleshooting problems, and continuing to learn. 
+
+<img width="975" height="284" alt="image" src="https://github.com/user-attachments/assets/ba6e15c0-eb9a-4674-945e-f80658416c5f" />
+
+
+
