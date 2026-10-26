@@ -25,6 +25,14 @@ There were parts of the project that made me frustrated, especially when I had s
 This course has strengthened my interest in software engineering, full-stack development, backend development, and areas related to cloud and DevOps. I am also interested in continuing to explore AI and game development. Even when finishing the course, I do not suddenly know every technology or solution. However, I feel like I now have a better foundation set up when approaching technology I have not used before, understanding how the pieces connect, troubleshooting problems, and continuing to learn. 
 
 <img width="975" height="284" alt="image" src="https://github.com/user-attachments/assets/ba6e15c0-eb9a-4674-945e-f80658416c5f" />
+Angular admin SPA is running.
+
+<img width="975" height="253" alt="image" src="https://github.com/user-attachments/assets/382ec8e1-823d-46b6-8800-bacc62c49214" />
+Express/Node backend is running.
+
+
+<img width="975" height="490" alt="image" src="https://github.com/user-attachments/assets/dfdab5d2-8de2-498d-b635-3e7180ab028e" />
+When logged out, there is no edit, or add in option. And if you noticed in the right upper hand corner there is ‘Sign In”.
 
 
 
