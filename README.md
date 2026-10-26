@@ -26,10 +26,10 @@ This course has strengthened my interest in software engineering, full-stack dev
 
 <img width="975" height="284" alt="image" src="https://github.com/user-attachments/assets/ba6e15c0-eb9a-4674-945e-f80658416c5f" />
 Angular admin SPA is running.
-
+______________________________________________________________________________________________________________________________________________________
 <img width="975" height="253" alt="image" src="https://github.com/user-attachments/assets/382ec8e1-823d-46b6-8800-bacc62c49214" />
 Express/Node backend is running.
-
+______________________________________________________________________________________________________________________________________________________
 
 <img width="975" height="490" alt="image" src="https://github.com/user-attachments/assets/dfdab5d2-8de2-498d-b635-3e7180ab028e" />
 When logged out, there is no edit, or add in option. And if you noticed in the right upper hand corner there is ‘Sign In”.
